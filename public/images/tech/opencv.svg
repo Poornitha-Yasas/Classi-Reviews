@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="OpenCV">
+  <defs>
+    <path id="cv-ring" d="M -6.5 11.26 A 13 13 0 1 1 6.5 11.26 L 3 5.2 A 6 6 0 1 0 -3 5.2 Z"/>
+  </defs>
+  <!-- Top Red Ring -->
+  <use href="#cv-ring" fill="#FF1744" transform="translate(32 18.5)"/>
+  <!-- Bottom-Left Green Ring -->
+  <use href="#cv-ring" fill="#7CB342" transform="translate(18.5 44) rotate(-120)"/>
+  <!-- Bottom-Right Blue Ring -->
+  <use href="#cv-ring" fill="#2979FF" transform="translate(45.5 44) rotate(120)"/>
+</svg>

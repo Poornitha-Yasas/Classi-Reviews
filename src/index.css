@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   BASE — Lenis controls smooth scroll (no native scroll-behavior: smooth)
+   ========================================================================== */
+@layer base {
+  html {
+    background-color: #0F0D0B;
+    color: #FAF6F0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #0F0D0B;
+  }
+}
+
+/* ==========================================================================
+   EDITORIAL CINEMA UTILITIES
+   ========================================================================== */
+@layer components {
+  .editorial-container {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .act-label {
+    @apply inline-flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em];
+  }
+
+  .display-xl {
+    @apply font-display font-extrabold uppercase tracking-[-0.03em] leading-[0.94];
+  }
+
+  .display-lg {
+    @apply font-display font-bold tracking-[-0.025em] leading-[1.06] text-3xl sm:text-5xl lg:text-[3.2rem];
+  }
+}
+
+/* ==========================================================================
+   AUTHENTIC 35MM FILM SPROCKET PERFORATIONS
+   ========================================================================== */
+.film-sprockets-dark {
+  height: 16px;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 10px,
+    #0F0D0B 10px,
+    #0F0D0B 24px,
+    transparent 24px,
+    transparent 36px
+  );
+}
+
+.film-sprockets-orange {
+  height: 12px;
+  background-image: repeating-linear-gradient(
+    to right,
+    transparent 0px,
+    transparent 12px,
+    rgba(255, 107, 0, 0.35) 12px,
+    rgba(255, 107, 0, 0.35) 26px,
+    transparent 26px,
+    transparent 42px
+  );
+}
+
+/* ==========================================================================
+   TACTILE SHUTTER WIPE HOVER (Gap Cards — Pure Graphic Motion, Zero Glow)
+   ========================================================================== */
+.shutter-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.shutter-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: #FF6B00;
+  transform: translateY(101%);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.shutter-card:hover::before {
+  transform: translateY(0%);
+}
+
+/* ==========================================================================
+   CAMERA FOCUS BRACKETS (Tech Wall Hover Lock)
+   ========================================================================== */
+.focus-cell {
+  position: relative;
+}
+
+.focus-corner {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: #FF6B00;
+  opacity: 0;
+  transition:
+    opacity 0.25s ease,
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.focus-corner-tl {
+  top: 10px;
+  left: 10px;
+  border-top-width: 2px;
+  border-left-width: 2px;
+  transform: translate(-5px, -5px);
+}
+
+.focus-corner-tr {
+  top: 10px;
+  right: 10px;
+  border-top-width: 2px;
+  border-right-width: 2px;
+  transform: translate(5px, -5px);
+}
+
+.focus-corner-bl {
+  bottom: 10px;
+  left: 10px;
+  border-bottom-width: 2px;
+  border-left-width: 2px;
+  transform: translate(-5px, 5px);
+}
+
+.focus-corner-br {
+  bottom: 10px;
+  right: 10px;
+  border-bottom-width: 2px;
+  border-right-width: 2px;
+  transform: translate(5px, 5px);
+}
+
+.focus-cell:hover .focus-corner {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* ==========================================================================
+   SUBTLE ANALOG FILM GRAIN OVERLAY (Carbon Sections Only)
+   ========================================================================== */
+.cinema-grain {
+  background-image: radial-gradient(rgba(255, 140, 0, 0.06) 1px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* ==========================================================================
+   REEL PAUSE ON HOVER
+   ========================================================================== */
+.reel-strip:hover .animate-reel-scroll {
+  animation-play-state: paused;
+}
+
+/* ==========================================================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  .animate-reel-scroll,
+  .animate-rec-blink {
+    animation: none !important;
+  }
+
+  .shutter-card::before,
+  .focus-corner {
+    transition: none !important;
+  }
+}

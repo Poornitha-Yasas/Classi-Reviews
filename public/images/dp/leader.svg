@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Group Leader Avatar">
+  <rect width="320" height="320" fill="#120F0D"/>
+  <!-- Bold Clapperboard Diagonal Top Strip -->
+  <rect x="0" y="0" width="320" height="24" fill="#FF6B00"/>
+  <path d="M24 0L8 24h20L44 0zm56 0L64 24h20L100 0zm56 0l-16 24h20l16-24zm56 0l-16 24h20l16-24zm56 0l-16 24h20l16-24zm56 0l-16 24h20l16-24z" fill="#120F0D"/>
+  <!-- Leader Geometric Emblem Ring -->
+  <polygon points="160,54 248,104 248,204 160,254 72,204 72,104" fill="none" stroke="#FF6B00" stroke-opacity="0.3" stroke-width="2"/>
+  <!-- Stylized Group Leader Bust -->
+  <circle cx="160" cy="134" r="33" fill="#FAF6F0"/>
+  <path d="M128 122c2-22 18-32 38-30 16 2 27 12 28 28-8-10-20-12-34-10-14 2-24 6-32 12z" fill="#FF6B00"/>
+  <path d="M74 294c6-58 38-90 86-90s80 32 86 90H74z" fill="#FF6B00"/>
+  <!-- Crisp Suit Lapel + Tie -->
+  <polygon points="134,205 160,252 186,205" fill="#120F0D"/>
+  <polygon points="154,205 166,205 163,246 160,252 157,246" fill="#FAF6F0"/>
+</svg>

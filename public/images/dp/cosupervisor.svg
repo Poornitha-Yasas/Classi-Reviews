@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Co-Supervisor Avatar">
+  <rect width="320" height="320" fill="#14110E"/>
+  <!-- Diagonal editorial grid accents -->
+  <path d="M0 240L240 0M80 320L320 80" stroke="#FF6B00" stroke-opacity="0.12" stroke-width="1.5"/>
+  <rect x="26" y="26" width="268" height="268" fill="none" stroke="#FAF6F0" stroke-opacity="0.1" stroke-width="1.5"/>
+  <!-- Dual orbit advisor motif -->
+  <circle cx="256" cy="64" r="16" fill="none" stroke="#FF6B00" stroke-width="2.5"/>
+  <circle cx="256" cy="64" r="6" fill="#FF6B00"/>
+  <!-- Stylized Female Co-Supervisor Silhouette (bun + collared attire) -->
+  <circle cx="160" cy="84" r="18" fill="#FF6B00"/>
+  <circle cx="160" cy="134" r="32" fill="#FAF6F0"/>
+  <path d="M128 128c4-20 18-30 32-30s28 10 32 30c-10-10-20-14-32-14s-22 4-32 14z" fill="#2A221C"/>
+  <!-- Shoulders & editorial V-collar -->
+  <path d="M78 286c8-56 38-84 82-84s74 28 82 84H78z" fill="#26201B" stroke="#FF6B00" stroke-width="2.5"/>
+  <path d="M128 204l32 38 32-38" fill="none" stroke="#FF6B00" stroke-width="4" stroke-linecap="square"/>
+  <polygon points="145,202 160,226 175,202" fill="#FAF6F0"/>
+  <!-- Bottom film index tick -->
+  <rect x="44" y="264" width="38" height="4" fill="#FF6B00"/>
+</svg>

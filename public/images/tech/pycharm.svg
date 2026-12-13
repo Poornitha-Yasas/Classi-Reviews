@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PyCharm">
+  <!-- Geometric Multi-Color Backdrop -->
+  <polygon points="6,12 42,6 58,34 26,58 6,44" fill="#21D789"/>
+  <polygon points="42,6 58,20 52,54 24,58" fill="#FCF84A"/>
+  <polygon points="28,6 58,18 58,38 36,30" fill="#07C3F2"/>
+  <!-- Inner JetBrains Black Square -->
+  <rect x="14" y="14" width="36" height="36" fill="#0F0D0B"/>
+  <!-- PC Monogram -->
+  <text
+    x="21"
+    y="35"
+    font-family="Plus Jakarta Sans, Arial, sans-serif"
+    font-weight="800"
+    font-size="16"
+    fill="#FFFFFF"
+  >PC</text>
+  <!-- Bottom Prompt Bar -->
+  <rect x="21" y="42" width="13" height="3" fill="#FFFFFF"/>
+</svg>

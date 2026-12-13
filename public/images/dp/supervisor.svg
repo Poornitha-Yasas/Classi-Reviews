@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Supervisor Avatar">
+  <rect width="320" height="320" fill="#14110E"/>
+  <!-- Subtle architectural radial lines -->
+  <circle cx="160" cy="148" r="112" fill="none" stroke="#FF6B00" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="160" cy="148" r="88" fill="none" stroke="#FAF6F0" stroke-opacity="0.1" stroke-width="1" stroke-dasharray="4 6"/>
+  <!-- Cinema viewfinder corners -->
+  <path d="M28 46V28H46M274 28H292V46M28 274V292H46M274 292H292V274" fill="none" stroke="#FF6B00" stroke-width="2.5"/>
+  <!-- Mentor star crest top-right -->
+  <path d="M254 58l4.5 9.5 10.5 1.5-7.6 7.3 1.8 10.4-9.2-4.9-9.2 4.9 1.8-10.4-7.6-7.3 10.5-1.5z" fill="#FF6B00"/>
+  <!-- Stylized Female Faculty Silhouette -->
+  <path d="M116 146c0-34 19-56 44-56s44 22 44 56c0 16-4 30-11 40h-66c-7-10-11-24-11-40z" fill="#2A221C" stroke="#FF6B00" stroke-width="2"/>
+  <circle cx="160" cy="134" r="30" fill="#FAF6F0"/>
+  <path d="M132 126c6-18 22-26 42-22 9 2 16 9 18 19-9-8-22-10-35-7-10 2-19 6-25 10z" fill="#14110E"/>
+  <!-- Structured blazer shoulders -->
+  <path d="M74 286c6-54 38-86 86-86s80 32 86 86H74z" fill="#FF6B00"/>
+  <path d="M134 202l26 42 26-42c-8-2-17-3-26-3s-18 1-26 3z" fill="#FAF6F0"/>
+  <path d="M148 202l12 24 12-24h-24z" fill="#14110E"/>
+</svg>

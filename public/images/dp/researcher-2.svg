@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="NLP Researcher Avatar">
+  <rect width="320" height="320" fill="#14110E"/>
+  <!-- Audio / Sentiment Waveform Bars Backdrop -->
+  <g fill="#FF6B00" fill-opacity="0.28">
+    <rect x="34" y="120" width="8" height="44"/>
+    <rect x="52" y="96" width="8" height="92"/>
+    <rect x="70" y="110" width="8" height="64"/>
+    <rect x="242" y="110" width="8" height="64"/>
+    <rect x="260" y="90" width="8" height="104"/>
+    <rect x="278" y="122" width="8" height="40"/>
+  </g>
+  <!-- Framed inner square -->
+  <rect x="92" y="64" width="136" height="136" fill="#1C1713" stroke="#FF6B00" stroke-width="2"/>
+  <!-- Stylized Researcher Bust -->
+  <circle cx="160" cy="134" r="31" fill="#FAF6F0"/>
+  <!-- Textured curly top silhouette -->
+  <path d="M130 124c2-18 14-28 30-28 18 0 30 10 31 28-6-7-14-10-24-9-11 1-24 2-37 9z" fill="#FF6B00"/>
+  <!-- Shoulders with hoodie/crewneck collar -->
+  <path d="M74 294c8-56 38-88 86-88s78 32 86 88H74z" fill="#FF6B00"/>
+  <path d="M132 206c6 18 16 28 28 28s22-10 28-28" fill="#14110E"/>
+  <line x1="146" y1="234" x2="146" y2="274" stroke="#14110E" stroke-width="3"/>
+  <line x1="174" y1="234" x2="174" y2="274" stroke="#14110E" stroke-width="3"/>
+</svg>

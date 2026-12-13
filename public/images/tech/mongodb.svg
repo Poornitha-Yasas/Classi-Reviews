@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MongoDB">
+  <!-- Leaf Left Half -->
+  <path
+    d="M32 6C24.5 15.2 18 24.4 18 35.6c0 9.6 5.8 16.4 12.6 19.3L32 58V6z"
+    fill="#59B85A"
+  />
+  <!-- Leaf Right Half -->
+  <path
+    d="M32 6c7.5 9.2 14 18.4 14 29.6 0 9.6-5.8 16.4-12.6 19.3L32 58V6z"
+    fill="#419D44"
+  />
+  <!-- Stem -->
+  <path d="M30.8 49.5h2.4l.6 9.5h-3.6z" fill="#D4C7B4"/>
+</svg>
