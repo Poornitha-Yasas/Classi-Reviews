@@ -72,11 +72,11 @@ const ProjectScope = () => {
               </blockquote>
 
               <div className="bg-ivory-warm border border-carbon/15 p-5 flex items-center gap-4">
-                <div className="shrink-0 bg-white border border-blaze/40 p-2.5">
+                <div className="shrink-0">
                   <img
-                    src="/images/logo/icon.png"
+                    src="/images/logo/logo.svg"
                     alt="ClassiReview emblem"
-                    className="h-9 w-auto object-contain"
+                    className="h-12 w-12 object-contain"
                   />
                 </div>
                 <div>

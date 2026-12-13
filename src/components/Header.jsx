@@ -131,13 +131,11 @@ const Header = () => {
         <div className="editorial-container h-16 sm:h-[72px] flex items-center justify-between gap-3">
           {/* Left: Cinema Brand */}
           <a href="#home" className="group inline-flex items-center gap-2.5 sm:gap-3 shrink-0">
-            <span className="h-9 px-2 rounded-md bg-ivory flex items-center justify-center border border-blaze/60 transition-transform duration-300 group-hover:-rotate-2">
-              <img
-                src="/images/logo/icon.png"
-                alt="ClassiReview logo"
-                className="h-6 w-auto object-contain"
-              />
-            </span>
+            <img
+              src="/images/logo/logo.svg"
+              alt="ClassiReview logo"
+              className="h-9 w-9 sm:h-10 sm:w-10 object-contain transition-transform duration-300 group-hover:-rotate-3 group-hover:scale-105"
+            />
             <div className="flex flex-col leading-none">
               <span className="font-display font-extrabold text-sm sm:text-lg tracking-tight text-ivory uppercase">
                 Classi<span className="text-blaze">Review</span>

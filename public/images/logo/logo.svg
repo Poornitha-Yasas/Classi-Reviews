@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ClassiReview Logo">
+  <!-- Film-Room Carbon Tile with Blaze Orange Border -->
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0F0D0B" stroke="#FF6B00" stroke-width="2.5"/>
+
+  <!-- Subtle Viewfinder Corner Ticks -->
+  <path
+    d="M10 15V10H15M49 10H54V15M10 49V54H15M49 54H54V49"
+    fill="none"
+    stroke="#FF6B00"
+    stroke-opacity="0.55"
+    stroke-width="1.6"
+    stroke-linecap="square"
+  />
+
+  <!-- Twin Film Reels (Heritage ClassiReview Camera Silhouette) -->
+  <circle cx="20.5" cy="21.5" r="7.5" fill="#FF6B00"/>
+  <circle cx="20.5" cy="21.5" r="2.6" fill="#0F0D0B"/>
+
+  <circle cx="34.5" cy="20" r="9" fill="#FF6B00"/>
+  <circle cx="34.5" cy="20" r="3.2" fill="#0F0D0B"/>
+  <circle cx="34.5" cy="14.5" r="1.2" fill="#0F0D0B"/>
+  <circle cx="34.5" cy="25.5" r="1.2" fill="#0F0D0B"/>
+  <circle cx="29" cy="20" r="1.2" fill="#0F0D0B"/>
+  <circle cx="40" cy="20" r="1.2" fill="#0F0D0B"/>
+
+  <!-- Sleek Ivory Camera Body -->
+  <rect x="13" y="29.5" width="29" height="19.5" rx="3.5" fill="#FAF6F0"/>
+
+  <!-- AI Scan Aperture Play/Focus Emblem inside Camera Body -->
+  <polygon points="24,34.5 24,44 33,39.25" fill="#0F0D0B"/>
+  <circle cx="17.5" cy="34.2" r="1.6" fill="#FF6B00"/>
+
+  <!-- Angled Blaze Orange Projector Lens Cone -->
+  <polygon points="42,35.5 52,30.5 52,48 42,43" fill="#FF6B00"/>
+</svg>
